@@ -1,0 +1,5 @@
+<svg viewBox="0 0 240 420" xmlns="http://www.w3.org/2000/svg" class="cocktail-glass-svg" data-glass="mug" aria-hidden="true">
+  <path class="glass-liquid" d="M 72.0 214.0 L 168.0 214.0 L 168.0 376.0 L 165.0 386.0 L 75.0 386.0 L 72.0 376.0 Z" fill="#1a0d05"/>
+  <path class="glass-handle" d="M 176 210 C 214 210 214 300 176 300" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/>
+  <path class="glass-outline" d="M 64.0 152.0 L 176.0 152.0 L 176.0 382.0 L 173.0 392.0 L 67.0 392.0 L 64.0 382.0 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

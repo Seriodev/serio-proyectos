@@ -1,0 +1,4 @@
+<svg viewBox="0 0 240 420" xmlns="http://www.w3.org/2000/svg" class="cocktail-glass-svg" data-glass="hurricane" aria-hidden="true">
+  <path class="glass-liquid" d="M 82.0 248.0 L 158.0 248.0 L 148.0 338.0 L 163.0 372.0 L 148.0 390.0 L 92.0 390.0 L 77.0 372.0 L 92.0 338.0 Z" fill="#a8341a"/>
+  <path class="glass-outline" d="M 48.0 62.0 L 192.0 62.0 L 140.0 226.0 L 188.0 344.0 L 160.0 388.0 L 152.0 398.0 L 88.0 398.0 L 80.0 388.0 L 52.0 344.0 L 100.0 226.0 Z" fill="none" stroke="currentColor" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

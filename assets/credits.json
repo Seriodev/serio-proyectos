@@ -1,0 +1,194 @@
+{
+  "note": "Fotografías de stock temporales (Openverse, licencias Creative Commons) usadas mientras TiTö lounge bar no suba sus propias fotos. Sustituir los archivos en assets/img/ por fotos reales del local cuando estén disponibles — ver README.md.",
+  "images": [
+    {
+      "file": "hero-bg.webp",
+      "used_in": "Hero (portada)",
+      "title": "Rooftop bar, bartenders preparando copas de noche",
+      "creator": "PattayaPatrol",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DFC_5211_Rooftop_bar_in_Pattaya_bartenders_mixing_drinks_as_guests_enjoy_the_night_city_lights_and_lively_atmosphere.jpg"
+    },
+    {
+      "file": "local-01.webp",
+      "used_in": "El Local (collage)",
+      "title": "Bar counter bottles",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/image/6030731/photo-image-public-domain-free"
+    },
+    {
+      "file": "local-02.webp",
+      "used_in": "El Local (collage)",
+      "title": "Sunny's Bar Interior",
+      "creator": "Tessa Bury",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=189783288"
+    },
+    {
+      "file": "local-03.webp",
+      "used_in": "El Local (collage)",
+      "title": "Hotel Lounge",
+      "creator": "Daria Nepriakhina",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/photo/hotel-lounge-904EAD50B0"
+    },
+    {
+      "file": "events-bg.webp",
+      "used_in": "Eventos privados (fondo)",
+      "title": "Sparks Sparkler",
+      "creator": "Desconocido / stocksnap",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/"
+    },
+    {
+      "file": "gallery-01.webp",
+      "used_in": "Galería",
+      "title": "Classic Daiquiri in Cocktail Glass",
+      "creator": "Will Shenton",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=49757545"
+    },
+    {
+      "file": "gallery-02.webp",
+      "used_in": "Galería",
+      "title": "Smoke black background",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/"
+    },
+    {
+      "file": "gallery-03.webp",
+      "used_in": "Galería",
+      "title": "Free whiskey glass ice",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/image/5911843/photo-image-public-domain-shape-wooden"
+    },
+    {
+      "file": "gallery-04.webp",
+      "used_in": "Galería",
+      "title": "Savoring the night - un brindis bajo luces de neón",
+      "creator": "PattayaPatrol",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:DFC_4572_Savoring_the_night_-_a_quiet_toast_under_neon_lights_in_Pattaya.jpg"
+    },
+    {
+      "file": "gallery-05.webp",
+      "used_in": "Galería",
+      "title": "Bartender exprimiendo limón para un cóctel",
+      "creator": "Guste Cibulskyte",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://wordpress.org/photos/photo/486a216f78/"
+    },
+    {
+      "file": "gallery-06.webp",
+      "used_in": "Galería",
+      "title": "Pouring two champagne glasses",
+      "creator": "Quinn Dombrowski",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=5259403"
+    },
+    {
+      "file": "gallery-07.webp",
+      "used_in": "Galería",
+      "title": "Grangestone Rum Cask Finish whisky",
+      "creator": "Desconocido",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Grangestone_Rum_Cask_Finish_whisky.jpg"
+    },
+    {
+      "file": "gallery-08.webp",
+      "used_in": "Galería",
+      "title": "Colorful stage lights background",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/"
+    },
+    {
+      "file": "gallery-09.webp",
+      "used_in": "Galería",
+      "title": "Macro view pouring alcoholic drink",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/image/3300705/free-photo-image-bar-glas-alcohol"
+    },
+    {
+      "file": "gallery-10.webp",
+      "used_in": "Galería",
+      "title": "Shakerato in a martini glass",
+      "creator": "Jdlrobson",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=40591035"
+    },
+    {
+      "file": "gallery-11.webp",
+      "used_in": "Galería",
+      "title": "Disco ball dark",
+      "creator": "Desconocido / rawpixel",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://www.rawpixel.com/"
+    },
+    {
+      "file": "gallery-12.webp",
+      "used_in": "Galería",
+      "title": "Gin and Tonic with ingredients",
+      "creator": "NotFromUtrecht",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=8529628"
+    },
+    {
+      "file": "gallery-13.webp",
+      "used_in": "Galería",
+      "title": "Whiskey Old Fashioned",
+      "creator": "Topher",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://wordpress.org/photos/photo/863634fffa/"
+    },
+    {
+      "file": "gallery-14.webp",
+      "used_in": "Galería",
+      "title": "Sunny's Bar Interior",
+      "creator": "Tessa Bury",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/w/index.php?curid=189783288"
+    },
+    {
+      "file": "gallery-15.webp",
+      "used_in": "Galería",
+      "title": "Cóctel elegante con twist de cítrico",
+      "creator": "Desconocido",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source_url": "https://commons.wikimedia.org/wiki/File:Elegant_cocktail_garnished_with_citrus_twist_presented_in_a_stylish_glass_on_a_wooden_bar.jpg"
+    },
+    {
+      "file": "gallery-16.webp",
+      "used_in": "Galería",
+      "title": "Candles Flames",
+      "creator": "Desconocido / stocksnap",
+      "license": "CC0 1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "source_url": "https://stocksnap.io/"
+    }
+  ]
+}
